@@ -1,7 +1,8 @@
 # go-ov
-A lightweight OpenVino client library for Go applications.
 
- ***NOTE:*** **This is still a work in progress and not recommended for production use yet. Suggestions and feedback are welcome.**
+[![Go Reference](https://pkg.go.dev/badge/github.com/intel/go-ov.svg)](https://pkg.go.dev/github.com/intel/go-ov)
+
+**A lightweight Go-lang client library for [OpenVino](https://github.com/openvinotoolkit/openvino) GenAI.**
 
 The purpose of this library is to simplify the using of local LLMs for light text-only inference jobs within Go applications in Windows without requiring the use of an entire OpenVINO Model Server (OVMS) installation. `go-ov` allows you to load any model compatible with OpenVINO in IR format and provides some control over how the model is loaded and utilized (CPU vs GPU vs NPU vs AUTO). Responses can be generated as full-text or token stream.
 
